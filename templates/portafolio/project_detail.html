@@ -1,0 +1,22 @@
+{% extends 'portafolio/base.html' %}
+{% load static %}
+
+{% block title %}{{ project.title }} — Proyecto{% endblock %}
+
+{% block content %}
+<article>
+  {% if project.image_url|slice:":4" == "http" %}
+    <img class="hero" src="{{ project.image_url }}" alt="{{ project.title }}">
+  {% else %}
+    <img class="hero" src="{% static project.image_url %}" alt="{{ project.title }}">
+  {% endif %}
+
+  <h1>{{ project.title }}</h1>
+  <p class="muted">Por {{ project.student.name }} • {{ project.created_at }}</p>
+  <p>{{ project.description }}</p>
+  <p class="links">
+    {% if project.repo_url %}<a href="{{ project.repo_url }}" target="_blank">Repositorio</a>{% endif %}
+    {% if project.demo_url %}<a href="{{ project.demo_url }}" target="_blank">Demo</a>{% endif %}
+  </p>
+</article>
+{% endblock %}

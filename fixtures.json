@@ -1,0 +1,58 @@
+[
+  {
+    "model": "portafolio.student",
+    "pk": 1,
+    "fields": {
+      "name": "Nicolás",
+      "slug": "nicolas",
+      "bio": "Estudiante de desarrollo web con foco en backend y buenas prácticas. Le encantan Django y las APIs limpias.",
+      "avatar_url": "portafolio/fotos/nicolas.jpg",
+      "email": "nicolas@example.com",
+      "github": "https://github.com/nicolas-dev",
+      "linkedin": "https://www.linkedin.com/in/nicolas-dev",
+      "skills": "Python, Django, PostgreSQL, REST, Docker"
+    }
+  },
+  {
+    "model": "portafolio.student",
+    "pk": 2,
+    "fields": {
+      "name": "Oscar",
+      "slug": "oscar",
+      "bio": "Apasionado por el frontend y la experiencia de usuario. Trabaja con React, accesibilidad y performance.",
+      "avatar_url": "portafolio/fotos/oscar.jpg",
+      "email": "oscar@example.com",
+      "github": "https://github.com/oscar-ui",
+      "linkedin": "https://www.linkedin.com/in/oscar-ui",
+      "skills": "JavaScript, React, UI/UX, Testing, CI/CD"
+    }
+  },
+  {
+    "model": "portafolio.project",
+    "pk": 1,
+    "fields": {
+      "student": 1,
+      "title": "API de Tareas",
+      "slug": "api-de-tareas",
+      "description": "API REST para gestionar tareas con autenticación y permisos por usuario.",
+      "image_url": "https://picsum.photos/seed/api/800/500",
+      "repo_url": "https://github.com/nicolas-dev/api-tareas",
+      "demo_url": "",
+      "created_at": "2025-08-01"
+    }
+  },
+  {
+    "model": "portafolio.project",
+    "pk": 2,
+    "fields": {
+      "student": 2,
+      "title": "Landing Accesible",
+      "slug": "landing-accesible",
+      "description": "Landing page con foco AA de accesibilidad y métricas de performance sobresalientes.",
+      "image_url": "https://picsum.photos/seed/landing/800/500",
+      "repo_url": "https://github.com/oscar-ui/landing-a11y",
+      "demo_url": "https://demo.example.com/landing-a11y",
+      "created_at": "2025-08-12"
+    }
+  }
+]

@@ -1,0 +1,20 @@
+{% extends 'portafolio/base.html' %}
+{% load static %}
+
+{% block title %}{{ student.name }} — Portafolio{% endblock %}
+
+{% block content %}
+<article class="profile">
+  {% if student.avatar_url|slice:":4" == "http" %}
+    <img class="avatar" src="{{ student.avatar_url }}" alt="{{ student.name }}">
+  {% else %}
+    <img class="avatar" src="{% static student.avatar_url %}" alt="{{ student.name }}">
+  {% endif %}
+
+  <div>
+    <h1>{{ student.name }}</h1>
+    <p>{{ student.bio }}</p>
+    <p><strong>Habilidades:</strong> {{ student.skills }}</p>
+  </div>
+</article>
+{% endblock %}

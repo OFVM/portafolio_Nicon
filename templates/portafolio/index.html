@@ -1,0 +1,52 @@
+{% extends 'portafolio/base.html' %}
+{% load static %}
+
+{% block title %}Portafolio — Inicio{% endblock %}
+
+{% block content %}
+<h1>Portafolio de Estudiantes</h1>
+
+<section>
+  <h2>Estudiantes</h2>
+  <div class="grid">
+    {% for s in students %}
+    <article class="card">
+      <a href="{% url 'student_detail' s.slug %}">
+        {% if s.avatar_url|slice:":4" == "http" %}
+          <img src="{{ s.avatar_url }}" alt="{{ s.name }}">
+        {% else %}
+          <img src="{% static s.avatar_url %}" alt="{{ s.name }}">
+        {% endif %}
+        <h3>{{ s.name }}</h3>
+        <p>{{ s.bio|truncatechars:120 }}</p>
+      </a>
+    </article>
+    {% empty %}
+    <p>No hay estudiantes todavía.</p>
+    {% endfor %}
+  </div>
+</section>
+
+<section>
+  <h2>Proyectos recientes</h2>
+  <div class="grid">
+    {% for p in latest_projects %}
+    <article class="card">
+      <a href="{% url 'project_detail' p.slug %}">
+        {% if p.image_url|slice:":4" == "http" %}
+          <img src="{{ p.image_url }}" alt="{{ p.title }}">
+        {% else %}
+          <img src="{% static p.image_url %}" alt="{{ p.title }}">
+        {% endif %}
+        <h3>{{ p.title }}</h3>
+        <p>{{ p.description|truncatechars:120 }}</p>
+        <span class="pill">{{ p.student.name }}</span>
+      </a>
+    </article>
+    {% empty %}
+    <p>No hay proyectos aún.</p>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}
+
