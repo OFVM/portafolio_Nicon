@@ -5,7 +5,7 @@
     "fields": {
       "name": "Nicolás",
       "slug": "nicolas",
-      "bio": "Estudiante de desarrollo web con foco en backend y buenas prácticas. Le encantan Django y las APIs limpias.",
+      "bio": "Soy estudiante de desarrollo web con foco en el backend y en la aplicación de buenas prácticas. Me apasiona construir arquitecturas sólidas, escalables y seguras, aplicando estándares de calidad y patrones de diseño. Disfruto trabajar con Django, bases de datos relacionales y no relacionales, además de diseñar APIs limpias y bien documentadas. También me interesa el despliegue en la nube y la automatización de procesos para optimizar el rendimiento de las aplicaciones. Mi objetivo es crecer como desarrollador backend integral y aportar en proyectos que generen un impacto tecnológico real.",
       "avatar_url": "portafolio/fotos/nicolas.jpg",
       "email": "nicolas@example.com",
       "github": "https://github.com/nicolas-dev",
@@ -19,7 +19,7 @@
     "fields": {
       "name": "Oscar",
       "slug": "oscar",
-      "bio": "Apasionado por el frontend y la experiencia de usuario. Trabaja con React, accesibilidad y performance.",
+      "bio": "Soy un apasionado del frontend y de la experiencia de usuario. Me enfoco en la interactividad, accesibilidad y rendimiento de las aplicaciones, trabajando con React y el ecosistema moderno de JavaScript. Me gusta diseñar interfaces intuitivas, inclusivas y visualmente atractivas, siempre cuidando el detalle. Tengo un gran interés en el diseño responsivo, la optimización de la performance y la integración con APIs. Estoy en constante aprendizaje de UI/UX y nuevas tendencias, con la meta de combinar diseño y programación para crear experiencias digitales memorables.",
       "avatar_url": "portafolio/fotos/oscar.jpg",
       "email": "oscar@example.com",
       "github": "https://github.com/oscar-ui",
